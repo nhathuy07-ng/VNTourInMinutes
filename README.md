@@ -1,6 +1,6 @@
-# Smart Itinerary Planner
+# VNTourInMinutes
 
-A minimalist, AI-powered travel itinerary generator that helps users build custom tours, complete with precise travel times and public transit instructions.
+Plan your one-day tours in Vietnam in minutes. Created as submission for AI Riser Vietnam 2026.
 
 ## Features
 
